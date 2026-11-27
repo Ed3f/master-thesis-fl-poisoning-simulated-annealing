@@ -7,10 +7,8 @@ name = "test-fl"
 version = "1.0.0"
 description = "Federated Learning with PyTorch and Flower (LSTM on PRSA stations)"
 dependencies = [
-    #"flwr[simulation]>=1.24.0",
     "flwr>=1.24.0",
     "torch==2.8.0+cpu",
-    #"torch==2.8.0",
     "pandas>=2.0.0",
     "numpy>=1.24.0",
     "scikit-learn>=1.3.0",
@@ -33,24 +31,54 @@ fraction-evaluate = 1       # % di client usati per evaluation
 local-epochs = 1            # epoche locali per ogni client
 learning-rate = 0.001       # LR del training locale
 batch-size = 64             # batch size locale
-malicious-ids = "3"         # IDs dei client malevoli    
+malicious-ids = "4"         # IDs dei client malevoli    
 k-noise = 0.0           
 kmax-target-id = 3
 noise-seed-base = 1337  
 
-[tool.flwr.federations] # Dove gira l'app
-#default = "local-simulation"
-default = "local-deployment"    # Cosi flwr run . usa direttamente il deployment
+thesis-active = false
+thesis-visibility = 0
+thesis-seed = 42
+thesis-tag = "test"
+thesis-root = "xfed_outputs"
+thesis-warmup = 5
 
-[tool.flwr.federations.local-simulation]    # Voce solo per Simulation (non per Deployment)
-options.num-supernodes = 5                  # 5 client (num-supernodes = numero di client)
+#######################################################################
+# CONFIGURATION MIGRATION NOTICE:
+#
+# What was previously called "federation config" for SuperLink
+# connections in pyproject.toml has been renamed and moved.
+#
+# These settings are now **SuperLink connection configuration**
+# and are defined in the Flower configuration file.
+#
+# The entries below are commented out intentionally and are kept
+# only as a migration reference.
+#
+# Docs: https://flower.ai/docs/framework/ref-flower-configuration.html
+#######################################################################
 
-# Per l'esecuzione locale (nodi eseguiti da terminali diversi)
-[tool.flwr.federations.local-deployment]
-address = "127.0.0.1:9093"
-insecure = true
+# [tool.flwr.federations] # Dove gira l'app
+# #default = "local-simulation"
+# default = "local-deployment"    # Cosi flwr run . usa direttamente il deployment
 
-# Per l'esecuzione su piu nodi fisici
-#[tool.flwr.federations.local-deployment]
-#address = "n08.maas:9093"
-#insecure = true
+# [tool.flwr.federations.local-simulation]    # Voce solo per Simulation (non per Deployment)
+# options.num-supernodes = 5                  # 5 client (num-supernodes = numero di client)
+
+# # Per l'esecuzione locale (nodi eseguiti da terminali diversi)
+# [tool.flwr.federations.local-deployment]
+# address = "127.0.0.1:9093"
+# insecure = true
+
+# # Per l'esecuzione su piu nodi fisici
+# #[tool.flwr.federations.local-deployment]
+# #address = "n08.maas:9093"
+# #insecure = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

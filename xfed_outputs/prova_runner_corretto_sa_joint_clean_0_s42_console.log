@@ -1,0 +1,140 @@
+Flower App configuration warnings in '/home/fede/Desktop/sa_joint/master-thesis-fl-poisoning-simulated-annealing/pyproject.toml':
+- Recommended property "license" missing in [project]
+Using SuperLink: local-simulation (127.0.0.1:39091)
+⚠️ Warning: `options.` fields in the SuperLink connection configuration are deprecated. Use `--federation-config` with `flwr run` instead. Alternatively, permanently set your simulation configuration via `flwr federation simulation-config`.
+⚠️ Warning: `--federation-config` was provided, so deprecated `options.` entries from the SuperLink connection in your Flower configuration will be ignored.
+Successfully started run 9478344033897619705
+[92mINFO [0m:      Starting logstream for run_id `9478344033897619705`
+[92mINFO [0m:      Starting Flower Simulation
+[93mWARNING [0m:   Since flwr 1.32, default simulated SuperNodes changed from 10 to 2.
+[92mINFO [0m:      Federation `@none/default` (5 simulated SuperNodes)
+[92mINFO [0m:      To change federation size, use the following command:
+[92mINFO [0m:      	flwr federation simulation-config @none/default <superlink> --num-supernodes <N>
+Successfully installed test-fl to /home/fede/.flwr/apps/giacomo.test-fl.1.0.0.f18d8e4d.
+[93mWARNING [0m:   Skipping `flwr` dependency from app requirements to avoid replacing the running Flower installation.
+[92mINFO [0m:      Created env for run in: /home/fede/.flwr/runtime-envs/9478344033897619705
+[92mINFO [0m:      Installing application dependencies...
+[92mINFO [0m:      uv sync took 28.6 seconds.
+[92mINFO [0m:      Installed: [alembic==1.20.1, annotated-doc==0.0.7, annotated-types==0.8.0, anyio==4.16.0, certifi==2026.11.20, cffi==2.1.1, charset-normalizer==3.5.3, click==8.5.1, cloudpickle==3.1.3, cryptography==50.0.2, fastapi==0.138.2, filelock==4.3.1, fsspec==2026.9.0, greenlet==3.5.6, grpcio==1.85.4, h11==0.16.0, httpcore==1.0.9, httptools==0.9.0, httpx==0.28.1, idna==3.20, iterators==0.0.2, jinja2==3.1.6, joblib==1.6.0, mako==1.4.3, markdown-it-py==4.3.0, markupsafe==3.0.4, mdurl==0.1.2, mpmath==1.3.0, narwhals==2.29.0, networkx==3.7, numpy==2.5.5, packaging==26.4, pandas==3.1.1, pathspec==1.1.1, prompt-toolkit==3.0.53, protobuf==6.33.6, pycparser==3.12, pycryptodome==3.24.1, pydantic-core==2.50.5, pydantic==2.14.4, pygments==2.21.0, python-dateutil==4.0.0, python-dotenv==1.2.4, pyyaml==6.0.4, requests==2.34.2, rich==14.3.4, scikit-learn==1.9.1, scipy==1.18.1, setuptools==84.2.1, shellingham==1.5.4, sqlalchemy==2.1.9, starlette==1.3.1, sympy==1.14.0, threadpoolctl==3.8.0, tomli-w==1.2.0, tomli==2.5.0, torch==2.8.0+cpu, typer==0.20.1, typing-extensions==4.16.0, typing-inspection==0.4.5, tzdata==2026.6, urllib3==2.8.0, uv==0.13.10, uvicorn==0.49.0, uvloop==0.23.0, watchfiles==1.3.0, wcwidth==0.9.5, websockets==17.4]
+[92mINFO [0m:      App dependencies installed successfully via uv sync.
+[92mINFO [0m:      Starting DistanceBasedDefenseStrategy strategy:
+[92mINFO [0m:      	├── Number of rounds: 3
+[92mINFO [0m:      	├── ArrayRecord (0.08 MB)
+[92mINFO [0m:      	├── ConfigRecord (train): {'lr': 0.001}
+[92mINFO [0m:      	├── ConfigRecord (evaluate): (empty!)
+[92mINFO [0m:      	├──> Sampling:
+[92mINFO [0m:      	│	├──Fraction: train (1.00) | evaluate ( 1.00)
+[92mINFO [0m:      	│	├──Minimum nodes: train (2) | evaluate (2)
+[92mINFO [0m:      	│	└──Minimum available nodes: 2
+[92mINFO [0m:      	└──> Keys in records:
+[92mINFO [0m:      		├── Weighted by: 'num-examples'
+[92mINFO [0m:      		├── ArrayRecord key: 'arrays'
+[92mINFO [0m:      		└── ConfigRecord key: 'config'
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1/3]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+/home/fede/Desktop/lstm_venv/lib/python3.13/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+[92mINFO [0m:      === [ROUND 1] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.2524 <= Threshold: 1.3827)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.0250 <= Threshold: 1.3827)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.3315 <= Threshold: 1.3827)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 1 ACCEPTED (Dist: 1.2894 <= Threshold: 1.3827)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 1 ACCEPTED
+[93mWARNING [0m:    [!] Client 3 REJECTED (Dist: 1.3901 > Threshold: 1.3827) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 3 REJECTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 1) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:3 | FP:1 | FN:1
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.003574618876312116, 'partition-id': 1.75}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=4461)[0m [Client 2] eval_mse=0.001391 eval_mae=0.019970 n=10175
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0014606264325678086, 'eval_mae': 0.021962870425491963}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2/3]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      === [ROUND 2] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 3 REJECTED (Dist: 1.1696 > Threshold: 1.1482) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 3 REJECTED!
+[92mINFO [0m:       [+] Client 1 ACCEPTED (Dist: 1.0069 <= Threshold: 1.1482)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 1 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.1411 <= Threshold: 1.1482)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 0.9489 <= Threshold: 1.1482)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 0.7964 <= Threshold: 1.1482)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:      --- SECURITY METRICS (Round 2) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:6 | FP:2 | FN:2
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0011441305182731453, 'partition-id': 1.75}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=4448)[0m [Client 2] eval_mse=0.001015 eval_mae=0.016149 n=10175[32m [repeated 5x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0009518954075853496, 'eval_mae': 0.017059291947820465}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3/3]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      === [ROUND 3] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.2084 <= Threshold: 1.2230)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 0.8106 <= Threshold: 1.2230)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.2401 > Threshold: 1.2230) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.0000 <= Threshold: 1.2230)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.0804 <= Threshold: 1.2230)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:      --- SECURITY METRICS (Round 3) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:9 | FP:3 | FN:3
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0007929396529563096, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=4448)[0m [Client 1] eval_mse=0.000972 eval_mae=0.017044 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0008286481049270941, 'eval_mae': 0.015566739862866748}
+[92mINFO [0m:      
+[92mINFO [0m:      Strategy execution finished in 55.33s
+[92mINFO [0m:      
+[92mINFO [0m:      Final results:
+[92mINFO [0m:      
+[92mINFO [0m:      	Global Arrays:
+[92mINFO [0m:      		ArrayRecord (0.076 MB)
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Train Metrics:
+[92mINFO [0m:      	{ 1: {'partition-id': '1.7500e+00', 'train_loss': '3.5746e-03'},
+[92mINFO [0m:      	  2: {'partition-id': '1.7500e+00', 'train_loss': '1.1441e-03'},
+[92mINFO [0m:      	  3: {'partition-id': '2.2500e+00', 'train_loss': '7.9294e-04'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 1: {'eval_mae': '2.1963e-02', 'eval_mse': '1.4606e-03'},
+[92mINFO [0m:      	  2: {'eval_mae': '1.7059e-02', 'eval_mse': '9.5190e-04'},
+[92mINFO [0m:      	  3: {'eval_mae': '1.5567e-02', 'eval_mse': '8.2865e-04'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	ServerApp-side Evaluate Metrics:
+[92mINFO [0m:      	{}
+[92mINFO [0m:      
+
+Saving final model to disk...
+[36m(ClientAppActor pid=4448)[0m [93mWARNING [0m:   Manually terminating ClientAppActor
+[36m(ClientAppActor pid=4460)[0m [Client 3] eval_mse=0.000755 eval_mae=0.014841 n=10175[32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=4455)[0m [93mWARNING [0m:   Manually terminating ClientAppActor
+[92mINFO [0m:      

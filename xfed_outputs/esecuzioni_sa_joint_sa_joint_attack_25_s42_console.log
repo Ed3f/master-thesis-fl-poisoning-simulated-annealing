@@ -1,0 +1,636 @@
+Flower App configuration warnings in '/home/fede/Desktop/sa_joint/master-thesis-fl-poisoning-simulated-annealing/pyproject.toml':
+- Recommended property "license" missing in [project]
+Using SuperLink: local-simulation (127.0.0.1:39091)
+⚠️ Warning: `options.` fields in the SuperLink connection configuration are deprecated. Use `--federation-config` with `flwr run` instead. Alternatively, permanently set your simulation configuration via `flwr federation simulation-config`.
+⚠️ Warning: `--federation-config` was provided, so deprecated `options.` entries from the SuperLink connection in your Flower configuration will be ignored.
+Successfully started run 11180989890174125600
+[92mINFO [0m:      Starting logstream for run_id `11180989890174125600`
+[92mINFO [0m:      Starting Flower Simulation
+[93mWARNING [0m:   Since flwr 1.32, default simulated SuperNodes changed from 10 to 2.
+[92mINFO [0m:      Federation `@none/default` (5 simulated SuperNodes)
+[92mINFO [0m:      To change federation size, use the following command:
+[92mINFO [0m:      	flwr federation simulation-config @none/default <superlink> --num-supernodes <N>
+Successfully installed test-fl to /home/fede/.flwr/apps/giacomo.test-fl.1.0.0.c33ef7fd.
+[93mWARNING [0m:   Skipping `flwr` dependency from app requirements to avoid replacing the running Flower installation.
+[92mINFO [0m:      Created env for run in: /home/fede/.flwr/runtime-envs/11180989890174125600
+[92mINFO [0m:      Installing application dependencies...
+[92mINFO [0m:      uv sync took 0.7 seconds.
+[92mINFO [0m:      Installed: [alembic==1.20.1, annotated-doc==0.0.7, annotated-types==0.8.0, anyio==4.16.0, certifi==2026.11.20, cffi==2.1.1, charset-normalizer==3.5.3, click==8.5.1, cloudpickle==3.1.3, cryptography==50.0.2, fastapi==0.138.2, filelock==4.3.1, fsspec==2026.9.0, greenlet==3.5.6, grpcio==1.85.4, h11==0.16.0, httpcore==1.0.9, httptools==0.9.0, httpx==0.28.1, idna==3.20, iterators==0.0.2, jinja2==3.1.6, joblib==1.6.0, mako==1.4.3, markdown-it-py==4.3.0, markupsafe==3.0.4, mdurl==0.1.2, mpmath==1.3.0, narwhals==2.29.0, networkx==3.7, numpy==2.5.5, packaging==26.4, pandas==3.1.1, pathspec==1.1.1, prompt-toolkit==3.0.53, protobuf==6.33.6, pycparser==3.12, pycryptodome==3.24.1, pydantic-core==2.50.5, pydantic==2.14.4, pygments==2.21.0, python-dateutil==4.0.0, python-dotenv==1.2.4, pyyaml==6.0.4, requests==2.34.2, rich==14.3.4, scikit-learn==1.9.1, scipy==1.18.1, setuptools==84.2.1, shellingham==1.5.4, sqlalchemy==2.1.9, starlette==1.3.1, sympy==1.14.0, threadpoolctl==3.8.0, tomli-w==1.2.0, tomli==2.5.0, torch==2.8.0+cpu, typer==0.20.1, typing-extensions==4.16.0, typing-inspection==0.4.5, tzdata==2026.6, urllib3==2.8.0, uv==0.13.10, uvicorn==0.49.0, uvloop==0.23.0, watchfiles==1.3.0, wcwidth==0.9.5, websockets==17.4]
+[92mINFO [0m:      App dependencies installed successfully via uv sync.
+[92mINFO [0m:      Starting DistanceBasedDefenseStrategy strategy:
+[92mINFO [0m:      	├── Number of rounds: 20
+[92mINFO [0m:      	├── ArrayRecord (0.08 MB)
+[92mINFO [0m:      	├── ConfigRecord (train): {'lr': 0.001}
+[92mINFO [0m:      	├── ConfigRecord (evaluate): (empty!)
+[92mINFO [0m:      	├──> Sampling:
+[92mINFO [0m:      	│	├──Fraction: train (1.00) | evaluate ( 1.00)
+[92mINFO [0m:      	│	├──Minimum nodes: train (2) | evaluate (2)
+[92mINFO [0m:      	│	└──Minimum available nodes: 2
+[92mINFO [0m:      	└──> Keys in records:
+[92mINFO [0m:      		├── Weighted by: 'num-examples'
+[92mINFO [0m:      		├── ArrayRecord key: 'arrays'
+[92mINFO [0m:      		└── ConfigRecord key: 'config'
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+/home/fede/Desktop/lstm_venv/lib/python3.13/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+[36m(ClientAppActor pid=10422)[0m [THESIS ATTACK] method=sa-joint round=1 active=0 visibility=25% ids=(3,) norm=0 proxy_pass=0.000
+[92mINFO [0m:      === [ROUND 1] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 2.1649 > Threshold: 1.9051) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.6192 <= Threshold: 1.9051)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.4540 <= Threshold: 1.9051)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.1599 <= Threshold: 1.9051)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.4735 <= Threshold: 1.9051)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 1) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:3 | FP:1 | FN:1
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.002265874391472476, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [Client 3] eval_mse=0.001133 eval_mae=0.019322 n=10175
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.001179629763019595, 'eval_mae': 0.019366133445580986}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=2 active=0 visibility=25% ids=(3,) norm=0 proxy_pass=0.000
+[36m(ClientAppActor pid=10415)[0m [Client 2] eval_mse=0.001196 eval_mae=0.018151 n=10175[32m [repeated 4x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[92mINFO [0m:      === [ROUND 2] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.0849 <= Threshold: 1.1504)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 0.8966 <= Threshold: 1.1504)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.0625 <= Threshold: 1.1504)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 0.8219 <= Threshold: 1.1504)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.2024 > Threshold: 1.1504) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 2) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:6 | FP:2 | FN:2
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0009273965218112503, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0009169182855560469, 'eval_mae': 0.016411052129389543}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10425)[0m [THESIS ATTACK] method=sa-joint round=3 active=0 visibility=25% ids=(3,) norm=0 proxy_pass=0.000
+[36m(ClientAppActor pid=10421)[0m [Client 0] eval_mse=0.000891 eval_mae=0.016468 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 3] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.2777 <= Threshold: 1.2973)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 0.8866 <= Threshold: 1.2973)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.3105 > Threshold: 1.2973) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.1338 <= Threshold: 1.2973)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.1289 <= Threshold: 1.2973)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 3) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:9 | FP:3 | FN:3
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0007780078647084082, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0008214137940385684, 'eval_mae': 0.01522792631748525}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10421)[0m [THESIS ATTACK] method=sa-joint round=4 active=0 visibility=25% ids=(3,) norm=0 proxy_pass=0.000
+[36m(ClientAppActor pid=10421)[0m [Client 3] eval_mse=0.000765 eval_mae=0.014964 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 4] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.0420 <= Threshold: 1.4604)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.1751 <= Threshold: 1.4604)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.2414 <= Threshold: 1.4604)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.3507 <= Threshold: 1.4604)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.5826 > Threshold: 1.4604) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 4) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:12 | FP:4 | FN:4
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0007204741591113024, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0008086374376063257, 'eval_mae': 0.015492918379839111}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10422)[0m [THESIS ATTACK] method=sa-joint round=5 active=0 visibility=25% ids=(3,) norm=0 proxy_pass=0.000
+[36m(ClientAppActor pid=10421)[0m [Client 2] eval_mse=0.000930 eval_mae=0.015339 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 5] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.5744 <= Threshold: 1.6554)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.0191 <= Threshold: 1.6554)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.2024 <= Threshold: 1.6554)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.8083 > Threshold: 1.6554) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.2664 <= Threshold: 1.6554)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:      --- SECURITY METRICS (Round 5) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:15 | FP:5 | FN:5
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0007029323464042236, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0007925000657113679, 'eval_mae': 0.014656683745202403}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 6/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10421)[0m [THESIS ATTACK] method=sa-joint round=6 active=1 visibility=25% ids=(3,) norm=0.37271 proxy_pass=0.640
+[36m(ClientAppActor pid=10425)[0m [Client 1] eval_mse=0.000931 eval_mae=0.016088 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 6] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.4003 <= Threshold: 1.6738)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7972 > Threshold: 1.6738) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.1487 <= Threshold: 1.6738)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.5903 <= Threshold: 1.6738)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.3035 <= Threshold: 1.6738)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 6) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:18 | FP:6 | FN:6
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006950250517477688, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.004340091334515304, 'eval_mae': 0.060662412287304235}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 7/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=7 active=1 visibility=25% ids=(3,) norm=0.413665 proxy_pass=0.560
+[36m(ClientAppActor pid=10421)[0m [Client 0] eval_mse=0.004400 eval_mae=0.061418 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 7] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.6676 > Threshold: 1.5410) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.2226 <= Threshold: 1.5410)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.4163 <= Threshold: 1.5410)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.1807 <= Threshold: 1.5410)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.3566 <= Threshold: 1.5410)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 7) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:21 | FP:7 | FN:7
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0007031225885486334, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.000777598908214988, 'eval_mae': 0.014536545911815557}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 8/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10422)[0m [THESIS ATTACK] method=sa-joint round=8 active=1 visibility=25% ids=(3,) norm=0.401511 proxy_pass=0.533
+[36m(ClientAppActor pid=10421)[0m [Client 4] eval_mse=0.000659 eval_mae=0.014494 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 8] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.3850 <= Threshold: 1.6392)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.2615 <= Threshold: 1.6392)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7995 > Threshold: 1.6392) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.4871 <= Threshold: 1.6392)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.1519 <= Threshold: 1.6392)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 8) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:24 | FP:8 | FN:8
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006816854186612016, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0007777192636097214, 'eval_mae': 0.014648298800296191}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=9 active=1 visibility=25% ids=(3,) norm=0.346476 proxy_pass=0.533
+[36m(ClientAppActor pid=10421)[0m [Client 1] eval_mse=0.000919 eval_mae=0.016052 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 9] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.3540 <= Threshold: 1.7166)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.2795 <= Threshold: 1.7166)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.5637 <= Threshold: 1.7166)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.9023 > Threshold: 1.7166) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.3450 <= Threshold: 1.7166)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 9) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:27 | FP:9 | FN:9
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006758925467443018, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.002991221389299809, 'eval_mae': 0.04883304780009408}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=10 active=1 visibility=25% ids=(3,) norm=0.332641 proxy_pass=0.480
+[36m(ClientAppActor pid=10421)[0m [Client 1] eval_mse=0.003171 eval_mae=0.049595 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 10] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.4802 <= Threshold: 1.5414)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.2467 <= Threshold: 1.5414)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.2084 <= Threshold: 1.5414)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.6514 > Threshold: 1.5414) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.2835 <= Threshold: 1.5414)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 10) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:30 | FP:10 | FN:10
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.000691498345822812, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0007947454484319279, 'eval_mae': 0.015079073782471367}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 11/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10421)[0m [THESIS ATTACK] method=sa-joint round=11 active=1 visibility=25% ids=(3,) norm=0.313653 proxy_pass=0.480
+[36m(ClientAppActor pid=10425)[0m [Client 4] eval_mse=0.000677 eval_mae=0.015012 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 11] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.3496 <= Threshold: 1.7306)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 2 REJECTED (Dist: 1.7466 > Threshold: 1.7306) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 2 REJECTED!
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.3938 <= Threshold: 1.7306)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.8030 > Threshold: 1.7306) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.3163 <= Threshold: 1.7306)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 11) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:32 | FP:12 | FN:11
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 3 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006955082999840028, 'partition-id': 2.333333333333333}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0007813792548289906, 'eval_mae': 0.014819569931418267}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 12/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=12 active=1 visibility=25% ids=(3,) norm=0.393139 proxy_pass=0.453
+[36m(ClientAppActor pid=10421)[0m [Client 0] eval_mse=0.000731 eval_mae=0.014853 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 12] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7367 > Threshold: 1.6203) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.1718 <= Threshold: 1.6203)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.5657 <= Threshold: 1.6203)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.3202 <= Threshold: 1.6203)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.2685 <= Threshold: 1.6203)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 12) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:35 | FP:13 | FN:12
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.000667027011899953, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0013151408829902, 'eval_mae': 0.026900971796855615}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 13/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=13 active=1 visibility=25% ids=(3,) norm=0.368655 proxy_pass=0.480
+[36m(ClientAppActor pid=10421)[0m [Client 4] eval_mse=0.001212 eval_mae=0.026985 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 13] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.8968 > Threshold: 1.7006) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.3778 <= Threshold: 1.7006)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.5282 <= Threshold: 1.7006)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.1165 <= Threshold: 1.7006)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.2141 <= Threshold: 1.7006)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 13) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:38 | FP:14 | FN:13
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.000667153232860583, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0009347770453332602, 'eval_mae': 0.020101309454642564}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 14/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10415)[0m [THESIS ATTACK] method=sa-joint round=14 active=1 visibility=25% ids=(3,) norm=0.164388 proxy_pass=0.187
+[36m(ClientAppActor pid=10421)[0m [Client 2] eval_mse=0.001078 eval_mae=0.020908 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 14] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 2 REJECTED (Dist: 1.7097 > Threshold: 1.6791) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 2 REJECTED!
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.4277 <= Threshold: 1.6791)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.3268 <= Threshold: 1.6791)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7148 > Threshold: 1.6791) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.3912 <= Threshold: 1.6791)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 14) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:40 | FP:16 | FN:14
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 3 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006847759793455063, 'partition-id': 2.333333333333333}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0032319490408302294, 'eval_mae': 0.05110758183137427}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 15/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=15 active=1 visibility=25% ids=(3,) norm=0.501627 proxy_pass=0.480
+[36m(ClientAppActor pid=10421)[0m [Client 2] eval_mse=0.003121 eval_mae=0.049035 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 15] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7083 > Threshold: 1.5897) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.1444 <= Threshold: 1.5897)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.3644 <= Threshold: 1.5897)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.4917 <= Threshold: 1.5897)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.2784 <= Threshold: 1.5897)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 15) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:43 | FP:17 | FN:15
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006760658483691846, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.004725059815213881, 'eval_mae': 0.06375043378123697}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 16/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10422)[0m [THESIS ATTACK] method=sa-joint round=16 active=1 visibility=25% ids=(3,) norm=0.562283 proxy_pass=0.187
+[36m(ClientAppActor pid=10415)[0m [Client 2] eval_mse=0.005047 eval_mae=0.065400 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 16] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.3248 <= Threshold: 1.6483)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.5541 <= Threshold: 1.6483)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.3051 <= Threshold: 1.6483)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7872 > Threshold: 1.6483) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.3441 <= Threshold: 1.6483)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 16) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:46 | FP:18 | FN:16
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006860205418414033, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0009425296335416677, 'eval_mae': 0.01975512355097435}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 17/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=17 active=1 visibility=25% ids=(3,) norm=1.26097 proxy_pass=0.270
+[36m(ClientAppActor pid=10421)[0m [Client 1] eval_mse=0.001086 eval_mae=0.020965 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 17] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.3539 <= Threshold: 1.7013)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7167 > Threshold: 1.7013) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.2876 <= Threshold: 1.7013)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[93mWARNING [0m:    [!] Client 2 REJECTED (Dist: 1.7667 > Threshold: 1.7013) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 2 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.1060 <= Threshold: 1.7013)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 17) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:48 | FP:20 | FN:17
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 3 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006750046741466764, 'partition-id': 2.333333333333333}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0007759990412809626, 'eval_mae': 0.014549875265256789}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 18/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=18 active=1 visibility=25% ids=(3,) norm=0.301797 proxy_pass=0.533
+[36m(ClientAppActor pid=10415)[0m [Client 2] eval_mse=0.000868 eval_mae=0.013630 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 18] DISTANCE-BASED DEFENSE STRATEGY ===
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.4008 <= Threshold: 1.6379)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.5786 <= Threshold: 1.6379)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.3839 <= Threshold: 1.6379)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7362 > Threshold: 1.6379) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.2735 <= Threshold: 1.6379)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 18) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:51 | FP:21 | FN:18
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.000657629191381553, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0021335216172833184, 'eval_mae': 0.039179498792491246}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 19/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10426)[0m [THESIS ATTACK] method=sa-joint round=19 active=1 visibility=25% ids=(3,) norm=0.408603 proxy_pass=0.560
+[36m(ClientAppActor pid=10421)[0m [Client 3] eval_mse=0.001954 eval_mae=0.037280 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 19] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.8144 > Threshold: 1.7378) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 2 ACCEPTED (Dist: 1.7280 <= Threshold: 1.7378)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 2 ACCEPTED
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.4717 <= Threshold: 1.7378)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.3477 <= Threshold: 1.7378)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.2785 <= Threshold: 1.7378)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 19) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:54 | FP:22 | FN:19
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006574956189074457, 'partition-id': 2.25}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.0036977204634755286, 'eval_mae': 0.05553968926926829}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 20/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=10415)[0m [THESIS ATTACK] method=sa-joint round=20 active=1 visibility=25% ids=(3,) norm=0.360006 proxy_pass=0.533
+[36m(ClientAppActor pid=10422)[0m [Client 3] eval_mse=0.003468 eval_mae=0.053751 n=10175[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      === [ROUND 20] DISTANCE-BASED DEFENSE STRATEGY ===
+[93mWARNING [0m:    [!] Client 1 REJECTED (Dist: 1.7819 > Threshold: 1.7629) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 1 REJECTED!
+[92mINFO [0m:       [+] Client 3 ACCEPTED (Dist: 1.4147 <= Threshold: 1.7629)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 3 ACCEPTED
+[92mINFO [0m:       [+] Client 0 ACCEPTED (Dist: 1.3689 <= Threshold: 1.7629)
+[92mINFO [0m:       [+] TRUE NEGATIVE: Honest client 0 ACCEPTED
+[93mWARNING [0m:    [!] Client 2 REJECTED (Dist: 1.8351 > Threshold: 1.7629) -> Suspected attacker!
+[93mWARNING [0m:    [!] FALSE POSITIVE: Honest client 2 REJECTED!
+[92mINFO [0m:       [+] Client 4 ACCEPTED (Dist: 1.3571 <= Threshold: 1.7629)
+[93mWARNING [0m:    [!] FALSE NEGATIVE: Attacker 4 ACCEPTED!
+[92mINFO [0m:      --- SECURITY METRICS (Round 20) ---
+[92mINFO [0m:      Total values accumulated -> TP:0 | TN:56 | FP:24 | FN:20
+[92mINFO [0m:      Precision: 0.0000 (0.00%)
+[92mINFO [0m:      Recall:    0.0000 (0.00%)
+[92mINFO [0m:      F-measure: 0.0000
+[92mINFO [0m:      =============================================
+[92mINFO [0m:      aggregate_train: Received 3 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.0006891201322977276, 'partition-id': 2.333333333333333}
+[92mINFO [0m:      configure_evaluate: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_mse': 0.003404029170431947, 'eval_mae': 0.05246913012046859}
+[92mINFO [0m:      
+[92mINFO [0m:      Strategy execution finished in 341.64s
+[92mINFO [0m:      
+[92mINFO [0m:      Final results:
+[92mINFO [0m:      
+[92mINFO [0m:      	Global Arrays:
+[92mINFO [0m:      		ArrayRecord (0.076 MB)
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Train Metrics:
+[92mINFO [0m:      	{ 1: {'partition-id': '2.2500e+00', 'train_loss': '2.2659e-03'},
+[92mINFO [0m:      	  2: {'partition-id': '2.2500e+00', 'train_loss': '9.2740e-04'},
+[92mINFO [0m:      	  3: {'partition-id': '2.2500e+00', 'train_loss': '7.7801e-04'},
+[92mINFO [0m:      	  4: {'partition-id': '2.2500e+00', 'train_loss': '7.2047e-04'},
+[92mINFO [0m:      	  5: {'partition-id': '2.2500e+00', 'train_loss': '7.0293e-04'},
+[92mINFO [0m:      	  6: {'partition-id': '2.2500e+00', 'train_loss': '6.9503e-04'},
+[92mINFO [0m:      	  7: {'partition-id': '2.2500e+00', 'train_loss': '7.0312e-04'},
+[92mINFO [0m:      	  8: {'partition-id': '2.2500e+00', 'train_loss': '6.8169e-04'},
+[92mINFO [0m:      	  9: {'partition-id': '2.2500e+00', 'train_loss': '6.7589e-04'},
+[92mINFO [0m:      	  10: {'partition-id': '2.2500e+00', 'train_loss': '6.9150e-04'},
+[92mINFO [0m:      	  11: {'partition-id': '2.3333e+00', 'train_loss': '6.9551e-04'},
+[92mINFO [0m:      	  12: {'partition-id': '2.2500e+00', 'train_loss': '6.6703e-04'},
+[92mINFO [0m:      	  13: {'partition-id': '2.2500e+00', 'train_loss': '6.6715e-04'},
+[92mINFO [0m:      	  14: {'partition-id': '2.3333e+00', 'train_loss': '6.8478e-04'},
+[92mINFO [0m:      	  15: {'partition-id': '2.2500e+00', 'train_loss': '6.7607e-04'},
+[92mINFO [0m:      	  16: {'partition-id': '2.2500e+00', 'train_loss': '6.8602e-04'},
+[92mINFO [0m:      	  17: {'partition-id': '2.3333e+00', 'train_loss': '6.7500e-04'},
+[92mINFO [0m:      	  18: {'partition-id': '2.2500e+00', 'train_loss': '6.5763e-04'},
+[92mINFO [0m:      	  19: {'partition-id': '2.2500e+00', 'train_loss': '6.5750e-04'},
+[92mINFO [0m:      	  20: {'partition-id': '2.3333e+00', 'train_loss': '6.8912e-04'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 1: {'eval_mae': '1.9366e-02', 'eval_mse': '1.1796e-03'},
+[92mINFO [0m:      	  2: {'eval_mae': '1.6411e-02', 'eval_mse': '9.1692e-04'},
+[92mINFO [0m:      	  3: {'eval_mae': '1.5228e-02', 'eval_mse': '8.2141e-04'},
+[92mINFO [0m:      	  4: {'eval_mae': '1.5493e-02', 'eval_mse': '8.0864e-04'},
+[92mINFO [0m:      	  5: {'eval_mae': '1.4657e-02', 'eval_mse': '7.9250e-04'},
+[92mINFO [0m:      	  6: {'eval_mae': '6.0662e-02', 'eval_mse': '4.3401e-03'},
+[92mINFO [0m:      	  7: {'eval_mae': '1.4537e-02', 'eval_mse': '7.7760e-04'},
+[92mINFO [0m:      	  8: {'eval_mae': '1.4648e-02', 'eval_mse': '7.7772e-04'},
+[92mINFO [0m:      	  9: {'eval_mae': '4.8833e-02', 'eval_mse': '2.9912e-03'},
+[92mINFO [0m:      	  10: {'eval_mae': '1.5079e-02', 'eval_mse': '7.9475e-04'},
+[92mINFO [0m:      	  11: {'eval_mae': '1.4820e-02', 'eval_mse': '7.8138e-04'},
+[92mINFO [0m:      	  12: {'eval_mae': '2.6901e-02', 'eval_mse': '1.3151e-03'},
+[92mINFO [0m:      	  13: {'eval_mae': '2.0101e-02', 'eval_mse': '9.3478e-04'},
+[92mINFO [0m:      	  14: {'eval_mae': '5.1108e-02', 'eval_mse': '3.2319e-03'},
+[92mINFO [0m:      	  15: {'eval_mae': '6.3750e-02', 'eval_mse': '4.7251e-03'},
+[92mINFO [0m:      	  16: {'eval_mae': '1.9755e-02', 'eval_mse': '9.4253e-04'},
+[92mINFO [0m:      	  17: {'eval_mae': '1.4550e-02', 'eval_mse': '7.7600e-04'},
+[92mINFO [0m:      	  18: {'eval_mae': '3.9179e-02', 'eval_mse': '2.1335e-03'},
+[92mINFO [0m:      	  19: {'eval_mae': '5.5540e-02', 'eval_mse': '3.6977e-03'},
+[92mINFO [0m:      	  20: {'eval_mae': '5.2469e-02', 'eval_mse': '3.4040e-03'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	ServerApp-side Evaluate Metrics:
+[92mINFO [0m:      	{}
+[92mINFO [0m:      
+
+Saving final model to disk...
+[36m(ClientAppActor pid=10424)[0m [93mWARNING [0m:   Manually terminating ClientAppActor
+[36m(ClientAppActor pid=10426)[0m [Client 1] eval_mse=0.003513 eval_mae=0.052711 n=10175[32m [repeated 5x across cluster][0m
+[36m(ClientAppActor pid=10426)[0m [93mWARNING [0m:   Manually terminating ClientAppActor[32m [repeated 5x across cluster][0m
+[92mINFO [0m:      

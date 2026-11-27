@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "five_clients": 5,
+  "malicious_client_id": 3,
+  "defense": "distance",
+  "attack_mode": "off",
+  "num_rounds": 20,
+  "warmup": 5,
+  "local_epochs": 1,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "mphm_visibility": 0,
+  "observed_ids_persistent": [],
+  "knowledge_delay_rounds": 1,
+  "mphm_visibility_weight": 0.5,
+  "mphm_trend": 0.25,
+  "mphm_alpha": 0.5,
+  "mphm_scale": 1.0,
+  "mphm_history_window": 5,
+  "dataset": "five original PRSA stations: scaled CSVs",
+  "evaluation": "existing ClientApp.evaluate LSTM PM2.5 test datasets"
+}

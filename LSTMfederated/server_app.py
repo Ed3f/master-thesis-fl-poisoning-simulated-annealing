@@ -1895,7 +1895,7 @@ def main(grid: Grid, context: Context) -> None:
 
     # --- STRATEGIES IMPLEMENTING DEFENSE ---
     #strategy = DistanceBasedDefenseStrategy(fraction_evaluate=fraction_evaluate,initial_global_sd=global_model.state_dict())
-    strategy = KMeansDefenseStrategy(fraction_evaluate=fraction_evaluate, initial_global_sd=global_model.state_dict())
+    strategy = DistanceBasedDefenseStrategy(fraction_evaluate=fraction_evaluate, initial_global_sd=global_model.state_dict(), malicious_id=4)
 
     # --- STRATEGIES IMPLEMENTING DEFENSE + COMPUTE K_max AT EACH ROUND ---
     #kmax_target_id: int = int(context.run_config.get("kmax-target-id", 3))

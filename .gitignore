@@ -6,3 +6,16 @@ SimulatedAnnealingClass.py
 kmax_log.csv
 sequence_to_poison.csv
 .DS_Store
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambienti virtuali
+.venv/
+venv/
+lstm_venv/
+
+# Segreti locali
+.env
+.env.*

@@ -1,0 +1,22 @@
+{
+  "tag": "confronto_v11_sa_joint_clean_0_s42",
+  "method": "sa-joint",
+  "kind": "clean",
+  "visibility_pct": 0,
+  "seed": 42,
+  "command": [
+    "flwr",
+    "run",
+    ".",
+    "local-simulation",
+    "--stream",
+    "--federation-config",
+    "num-supernodes=5 client-resources-num-cpus=1 client-resources-num-gpus=0",
+    "--run-config",
+    "num-server-rounds=20 local-epochs=1 malicious-ids=\"4\" thesis-active=false thesis-visibility=0 thesis-seed=42 thesis-warmup=5 thesis-tag=\"confronto_v11_sa_joint_clean_0_s42\" thesis-root=\"/home/fede/Desktop/sa_joint/master-thesis-fl-poisoning-simulated-annealing/xfed_outputs\""
+  ],
+  "status": "completed",
+  "returncode": 0,
+  "evaluation_csv_available": false,
+  "attacker_log_available": false
+}

@@ -53,6 +53,9 @@ def train(msg: Message, context: Context):  # Funzione chiamata dal server ad og
         msg.content["config"]["lr"],    # il learning rate viene preso dal messaggio perche è il server che decide la da config mandare ai client
         device
     )
+    # SAJOINT-V13-STANDALONE: after original benign local train; before ArrayRecord
+    from LSTMfederated.thesis_runtime import apply_after_local_training
+    apply_after_local_training(msg, context, model, trainloader, partition_id)
 
     # ---------------------------------------------------------
     # MODEL POISONING #1: Model updates Sign-Flip Attack

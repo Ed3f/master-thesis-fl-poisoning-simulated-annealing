@@ -1,0 +1,60 @@
+╭────────────────── Update available ───────────────────╮
+│ A newer Flower version is available: 1.43.0 -> 1.44.0 │
+│ Upgrade: python -m pip install -U flwr                │
+╰───────────────────────────────────────────────────────╯
+
+🌸 Heads up from Flower!
+
+We detected legacy usage of this command that relies on connection
+settings from your pyproject.toml.
+
+Flower will migrate any relevant settings to the new Flower config.
+
+Learn more: https://flower.ai/docs/framework/ref-flower-configuration.html
+
+✅ Migration completed successfully!
+
+Migrated SuperLink connections:
+  local-simulation
+  local-deployment (default)
+Flower App configuration warnings in '/home/fede/Desktop/sa_joint/master-thesis-fl-poisoning-simulated-annealing/pyproject.toml':
+- Recommended property "license" missing in [project]
+Starting local SuperLink on 127.0.0.1:39091...
+Using SuperLink: local-simulation (127.0.0.1:39091)
+⚠️ Warning: `options.` fields in the SuperLink connection configuration are deprecated. Use `--federation-config` with `flwr run` instead. Alternatively, permanently set your simulation configuration via `flwr federation simulation-config`.
+⚠️ Warning: `--federation-config` was provided, so deprecated `options.` entries from the SuperLink connection in your Flower configuration will be ignored.
+Successfully started run 13783114135283480107
+[92mINFO [0m:      Starting logstream for run_id `13783114135283480107`
+[92mINFO [0m:      Starting Flower Simulation
+[93mWARNING [0m:   Since flwr 1.32, default simulated SuperNodes changed from 10 to 2.
+[92mINFO [0m:      Federation `@none/default` (5 simulated SuperNodes)
+[92mINFO [0m:      To change federation size, use the following command:
+[92mINFO [0m:      	flwr federation simulation-config @none/default <superlink> --num-supernodes <N>
+Successfully installed test-fl to /home/fede/.flwr/apps/giacomo.test-fl.1.0.0.0f94f1c8.
+[93mWARNING [0m:   Skipping `flwr` dependency from app requirements to avoid replacing the running Flower installation.
+[92mINFO [0m:      Created env for run in: /home/fede/.flwr/runtime-envs/13783114135283480107
+[92mINFO [0m:      Installing application dependencies...
+[92mINFO [0m:      uv sync took 0.6 seconds.
+[91mERROR [0m:     Simulation raised an exception
+Traceback (most recent call last):
+  File "/home/fede/Desktop/lstm_venv/lib/python3.13/site-packages/flwr/simulation/app.py", line 278, in run_simulation_process
+    runtime_env_dir = install_app_dependencies(
+        app_path,
+    ...<10 lines>...
+        },
+    )
+  File "/home/fede/Desktop/lstm_venv/lib/python3.13/site-packages/flwr/supercore/superexec/dependency_installer.py", line 158, in install_app_dependencies
+    raise RuntimeDependencyInstallationError(f"uv sync failed: {sync_error}")
+flwr.supercore.superexec.dependency_installer.RuntimeDependencyInstallationError: uv sync failed: exit code 1: warning: `VIRTUAL_ENV=/home/fede/Desktop/lstm_venv` does not match the project environment path `/home/fede/.flwr/runtime-envs/13783114135283480107` and will be ignored; use `--active` to target the active environment instead
+Using CPython 3.13.5 interpreter at: /home/fede/Desktop/lstm_venv/bin/python
+Creating virtual environment at: /home/fede/.flwr/runtime-envs/13783114135283480107
+warning: No `requires-python` value found in the workspace. Defaulting to `>=3.13`.
+error: No solution found when resolving dependencies
+  cause: Because there is no version of torch==2.8.0+cpu and your project
+         depends on torch==2.8.0+cpu, we can conclude that your project's
+         requirements are unsatisfiable.
+[91mERROR [0m:     Exit Code: 608
+
+Runtime installation of app dependencies failed. Check the logs for details.
+
+For more information, visit: <https://flower.ai/docs/framework/1.43/en/ref-exit-codes/608.html>

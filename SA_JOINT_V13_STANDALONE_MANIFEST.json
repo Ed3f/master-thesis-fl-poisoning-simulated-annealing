@@ -1,0 +1,42 @@
+{
+  "version": "SA_JOINT_V13_LOMBARDI_PROXY_STANDALONE",
+  "created_utc": "2026-11-25T09:44:59.670396+00:00",
+  "attacker_id": 4,
+  "honest_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "num_clients": 5,
+  "local_epochs": 1,
+  "selected_defense": "DistanceBasedDefenseStrategy",
+  "defense_z": 1.0,
+  "fixed_peer_ids": true,
+  "observation_round": "t-1",
+  "before_sha256": {
+    "LSTMfederated/server_app.py": "807c2308b447c64a19cc3fb5791d5d5f3491d3619eb5e934efb412cc10be2c93",
+    "LSTMfederated/client_app.py": "60cd0e7f1cc2c03f4d63bba9da0b5c78ed3436209dff4b58ab8da07c695a343a",
+    "LSTMfederated/task.py": "cecb83d2d1cd9518c69f2b75d1cad33ca818337b42b30192cfd0c136c6f145e0",
+    "pyproject.toml": "9717549bda2a5c9c47ac5cc4e55ab0c0eb2439cc316925d1ab70ac2597f0d9c7"
+  },
+  "after_sha256": {
+    "LSTMfederated/server_app.py": "ff8efe8d15409a86afbf8f468100ee75971e3631448de23ad34dd8d9767269bd",
+    "LSTMfederated/client_app.py": "0a366a8adfc48cbf9a90594d5f6d93c7525814dd730751a9eebb34357c2439d5",
+    "LSTMfederated/task.py": "cecb83d2d1cd9518c69f2b75d1cad33ca818337b42b30192cfd0c136c6f145e0",
+    "pyproject.toml": "98e5655fe2a99a7352b7cb7a01b322e2fdead0e3a0fe08395465a82bb9988d4d"
+  },
+  "added_sha256": {
+    "LSTMfederated/thesis_helpers.py": "906fd2857eaceea3b79f3a7721f991ed77ab036fa3bf52288a2356a8a2399e3a",
+    "LSTMfederated/thesis_scenarios.py": "a9fafaf599e3953c46729b1656042f7ae6ff0bbeb15d30ad7d632c23a278dcc6",
+    "LSTMfederated/thesis_sa_joint.py": "af188d3dac4dc5f18c1221beb0957461c7030c7567c9399bbe73fc59dbc3adff",
+    "LSTMfederated/thesis_runtime.py": "8dcfa1fe62994e298ff4b37e36bdd1729454708ffd78e39227eb6eb40fb5187c",
+    "ESEGUI_TEST.py": "3c010450de6dcab440ef3f37bc5b519394e928d2103fd0efe913f12209ee8623",
+    "ANALIZZA_TEST.py": "bbac92b0cb0c15a884c2e15531ca02f14d0efe947e052bc109e42ea2f81aae3d",
+    "VALIDA_PROXY_OFFLINE.py": "9d3aa2683a1dd0ac94ef2a7ffa5b7dcd59d2830e94ea647fbfed83b20239c95b",
+    "VERIFICA_INSTALLAZIONE.py": "309af5192a9e086e8ca507d1b708255972860d1dc03c139f8846ef16c1ff9e81",
+    "ANALIZZA_DANNO.py": "c7dbe009f25e80c70a7f8d318dc2922958fdcc44ce2537e901b25f35cb196341"
+  },
+  "defense_class_sha256": "5682aa61f6b74901cccf6933e7eb6e6547ccd86af32a3ef68b2bc4222f4c17dd",
+  "notes": "Original defense class remains byte-for-byte identical at source-node level."
+}
